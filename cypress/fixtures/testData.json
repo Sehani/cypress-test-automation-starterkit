@@ -1,0 +1,27 @@
+{
+  "users": {
+    "validUser": {
+      "email": "demo@example.com",
+      "password": "password",
+      "name": "Demo User"
+    },
+    "newUser": {
+      "name": "Test User",
+      "email": "test@example.com",
+      "password": "testpassword123",
+      "confirmPassword": "testpassword123"
+    },
+    "invalidUser": {
+      "email": "invalid@example.com",
+      "password": "wrongpassword",
+      "name": "Invalid User"
+    }
+  },
+  "urls": {
+    "home": "/",
+    "login": "/login",
+    "signup": "/signup",
+    "dashboard": "/dashboard"
+  }
+}
+
